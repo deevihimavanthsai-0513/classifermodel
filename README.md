@@ -124,7 +124,7 @@ GrainPalette/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/GrainPalette.git
+git clone https://github.com/deevihimavanthsai-0513/GrainPalette.git
 cd GrainPalette
 ```
 
