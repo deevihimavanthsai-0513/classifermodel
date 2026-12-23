@@ -79,11 +79,10 @@ User Upload
 
 ## 📸 Screenshots
 
-> Replace these images with screenshots from your project.
+
 
 ### Home Page
 
-![Home](screenshots/home.png)
 
 ### Prediction Result
 
@@ -236,4 +235,4 @@ Workflow file:
 
 B.Tech Artificial Intelligence & Data Science
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/deevihimavanthsai-0513
